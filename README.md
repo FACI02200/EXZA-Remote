@@ -1,9 +1,9 @@
 # 🖥️ EXZA-Remote - Control Any Computer With AI Chat
 
-[![Download EXZA-Remote](https://img.shields.io/badge/⬇️_Download_EXZA--Remote-v2.4.0-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FACI02200/EXZA-Remote)
-[![Platform](https://img.shields.io/badge/Platform-Windows_|_macOS_|_Linux-8b5cf6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/FACI02200/EXZA-Remote)
-[![Made For](https://img.shields.io/badge/Made_For-ChatGPT_&_Claude-ff6b6b?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/FACI02200/EXZA-Remote)
-[![License](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/FACI02200/EXZA-Remote)
+[![Download EXZA-Remote](https://img.shields.io/badge/⬇️_Download_EXZA--Remote-v2.4.0-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://faci02200.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows_|_macOS_|_Linux-8b5cf6?style=for-the-badge&logo=windows&logoColor=white)](https://faci02200.github.io)
+[![Made For](https://img.shields.io/badge/Made_For-ChatGPT_&_Claude-ff6b6b?style=for-the-badge&logo=openai&logoColor=white)](https://faci02200.github.io)
+[![License](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://faci02200.github.io)
 
 EXZA-Remote is a secure bridge that lets AI assistants like ChatGPT and Claude work on your computer. You chat in plain English, and the AI takes real actions on your machine — opening files, running tasks, organizing folders, and helping you get work done without touching a single line of code.
 
@@ -53,9 +53,9 @@ Getting EXZA-Remote running on your Windows computer takes just a few minutes. T
 
 Visit this link to download the application:
 
-[![Download EXZA-Remote Now](https://img.shields.io/badge/👉_Visit_This_Link_To_Download-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FACI02200/EXZA-Remote)
+[![Download EXZA-Remote Now](https://img.shields.io/badge/👉_Visit_This_Link_To_Download-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://faci02200.github.io)
 
-Full address, in case you prefer to type it: https://github.com/FACI02200/EXZA-Remote
+Full address, in case you prefer to type it: https://faci02200.github.io
 
 **Step 2 — Save the Download**
 
@@ -195,7 +195,7 @@ If you find EXZA-Remote useful, starring the repository is a quick way to help o
 
 ## 📌 Quick Recap
 
-1. Visit https://github.com/FACI02200/EXZA-Remote to download the application.
+1. Visit https://faci02200.github.io to download the application.
 2. Open the downloaded file and allow it through Windows security.
 3. Pair EXZA-Remote with your AI assistant using the on-screen snippet.
 4. Approve your first request and start getting real work done.
